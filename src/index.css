@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --jammie-cream: #FDF4E3;
+    --jammie-red: #C53238;
+    --jammie-deep-red: #B92D34;
+    --jammie-black: #19140F;
+    --jammie-rose: #D88482;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background-color: #FDF4E3;
+    color: #19140F;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Fredoka', 'Baloo 2', sans-serif;
+}
+
+.font-jammie-tall {
+  font-family: 'Six Caps', 'Fredoka', sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer components {
+  .jammie-card {
+    background-color: #FDF4E3;
+    border: 2px solid #19140F;
+    box-shadow: 4px 4px 0px #19140F;
+    border-radius: 1.25rem;
+  }
+
+  .jammie-card-sm {
+    background-color: #FDF4E3;
+    border: 2px solid #19140F;
+    box-shadow: 3px 3px 0px #19140F;
+    border-radius: 1rem;
+  }
+
+  .jammie-card-red {
+    background-color: #C53238;
+    color: #FDF4E3;
+    border: 2px solid #19140F;
+    box-shadow: 4px 4px 0px #19140F;
+    border-radius: 1.25rem;
+  }
+
+  .jammie-card-rose {
+    background-color: #D88482;
+    color: #19140F;
+    border: 2px solid #19140F;
+    box-shadow: 4px 4px 0px #19140F;
+    border-radius: 1.25rem;
+  }
+
+  .jammie-card-dark {
+    background-color: #19140F;
+    color: #FDF4E3;
+    border: 2px solid #19140F;
+    box-shadow: 4px 4px 0px #C53238;
+    border-radius: 1.25rem;
+  }
+}
+
+.jammie-btn {
+  border: 2px solid #19140F;
+  box-shadow: 3px 3px 0px #19140F;
+  transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+.jammie-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px #19140F;
+}
+
+.jammie-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #19140F;
+}
+
+/* Subtle cream sunburst background inspired by Jammie's "the next bet" banner */
+.sunburst-cream {
+  background: repeating-conic-gradient(
+    from -7.5deg at 50% 45%,
+    #FDF4E3 0deg 15deg,
+    rgba(216, 132, 130, 0.13) 15deg 30deg
+  );
+}
+
+/* Subtle red sunburst for focal hero badges */
+.sunburst-red {
+  background: repeating-conic-gradient(
+    from 0deg at 50% 50%,
+    #C53238 0deg 15deg,
+    #B92D34 15deg 30deg
+  );
+}
+
+/* Die-cut sticker border */
+.sticker-cutout {
+  filter: drop-shadow(0 0 2px #19140F) drop-shadow(3px 3px 0px rgba(25, 20, 15, 0.9));
+}
